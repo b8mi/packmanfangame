@@ -1,47 +1,53 @@
 # Maze Rush
 
-Maze Rush is a neon-styled arcade maze game built with Python and Pygame. Collect every dot, dodge four hunters, and grab power orbs to turn the chase around.
+A neon arcade maze game developed using Python and Pygame. Navigate through the maze, collect all dots, escape four hunters, and use power orbs to fight back.
 
 ## Features
 
-- Smooth grid-based movement with keyboard controls
-- Four enemies with different chase behaviors
-- Power orbs that make enemies vulnerable
-- Bonus fruit, score combos, and extra points
-- Multiple levels with increasing difficulty
-- Three lives per run
-- Locally saved personal best
-- Neon arcade visuals drawn with Pygame
-- No external image or audio assets required
+- Keyboard-controlled, smooth grid-based movement
+- Four hunters with unique chasing behaviors
+- Power orbs that temporarily make enemies vulnerable
+- Bonus fruit and score combos for additional points
+- Progressive levels with increasing difficulty
+- Three lives per game
+- Automatic local high-score storage
+- Neon-style graphics rendered directly with Pygame
+- No external image or sound assets needed
 
 ## Requirements
 
-- Python 3.9 or newer
+- Python 3.9+
 - Pygame
 
-## Installation
+## Getting Started
+
+Install the required dependencies:
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-## Run
+Launch the game:
 
 ```bash
 python main.py
 ```
 
-## Controls
+## Keyboard Controls
 
-| Key | Action |
+| Action | Key |
 |---|---|
-| Arrow keys / WASD | Move |
-| Enter / Space | Start or resume |
-| Esc | Pause |
-| Q | Return to the main menu while paused |
-| R | Restart after game over |
+| Movement | Arrow keys or WASD |
+| Start / Resume | Enter or Space |
+| Pause game | Esc |
+| Return to menu while paused | Q |
+| Restart after game over | R |
 
-## Project structure
+## High Score
+
+Your personal best is stored locally in `highscore.json`. The game automatically creates this file, and it is excluded from Git.
+
+## Project Structure
 
 ```text
 MazeRush/
@@ -50,5 +56,3 @@ MazeRush/
 ├── requirements.txt
 └── .gitignore
 ```
-
-Your personal best is saved locally in `highscore.json` when you play. That file is created automatically and is excluded from Git.
