@@ -3,7 +3,6 @@ from pathlib import Path
 import json
 import math
 import random
-
 import pygame
 
 pygame.init()
